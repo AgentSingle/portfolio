@@ -20,14 +20,26 @@
       </p>
     </div>
 
-    <div class="tech-cloud">
-      <span
-        v-for="tech in technologies"
-        :key="tech"
-        class="tech-chip"
+    <div class="category-grid">
+      <div
+        v-for="group in technologies"
+        :key="group.category"
+        class="category-card"
       >
-        {{ tech }}
-      </span>
+        <h4 class="category-title">
+          {{ group.category }}
+        </h4>
+
+        <div class="tech-cloud">
+          <span
+            v-for="tech in group.items"
+            :key="tech"
+            class="tech-chip"
+          >
+            {{ tech }}
+          </span>
+        </div>
+      </div>
     </div>
   </div>
 </template>
@@ -207,6 +219,94 @@ defineProps({
 .tech-chip {
   position: relative;
   z-index: 1;
+}
+
+.category-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(320px, 1fr)
+    );
+
+  gap: 24px;
+
+  margin-top: 50px;
+}
+
+.category-card {
+  padding: 24px;
+
+  border-radius: 24px;
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.03
+  );
+
+  border: 1px solid rgba(
+    255,
+    255,
+    255,
+    0.08
+  );
+
+  backdrop-filter: blur(12px);
+
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(
+    99,
+    102,
+    241,
+    0.25
+  );
+
+  box-shadow:
+    0 15px 35px rgba(
+      99,
+      102,
+      241,
+      0.08
+    );
+}
+
+.category-title {
+  margin-bottom: 18px;
+
+  color: #f8fafc;
+
+  font-size: 1rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.5px;
+}
+
+.category-title::after {
+  content: '';
+
+  display: block;
+
+  width: 50px;
+
+  height: 2px;
+
+  margin-top: 10px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #06b6d4,
+      transparent
+    );
 }
 
 @media (max-width: 768px) {

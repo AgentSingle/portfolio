@@ -136,29 +136,83 @@ export const categories = [
 ]
 
 export const technologies = [
-  'Flutter',
-  'Dart',
-  'Python',
-  'Django',
-  'FastAPI',
-  'Vue 3',
-  'JavaScript',
-  'TypeScript',
-  'HTML',
-  'CSS',
-  'SCSS',
-  'SQLite',
-  'PostgreSQL',
-  'MySQL',
-  'Git',
-  'GitHub',
-  'REST API',
-  'Docker',
+  {
+    category: 'Programming Languages',
+    items: [
+      'Dart',
+      'Python',
+      'JavaScript',
+    ],
+  },
+
+  {
+    category: 'Frontend Development',
+    items: [
+      'Vue 3',
+      'HTML',
+      'CSS',
+      'SCSS',
+      'jQuery',
+    ],
+  },
+
+  {
+    category: 'Backend Development',
+    items: [
+      'Django',
+      'DRF',
+      'REST API',
+      'Strapi',
+    ],
+  },
+
+  {
+    category: 'Mobile Development',
+    items: [
+      'Flutter',
+    ],
+  },
+
+  {
+    category: 'Desktop Development',
+    items: [
+      'Tauri',
+      'Electron',
+    ],
+  },
+
+  {
+    category: 'Databases',
+    items: [
+      'SQLite',
+      'PostgreSQL',
+      'Firebase',
+    ],
+  },
+
+  {
+    category: 'DevOps & Deployment',
+    items: [
+      'Git',
+      'GitHub',
+      'CI/CD',
+      'Monolith Deployment',
+      'Microservice Deployment',
+      'App Publishing',
+    ],
+  },
+
+  {
+    category: 'Monitoring & Analytics',
+    items: [
+      'Grafana',
+    ],
+  },
 ]
 
 export const stats = [
   {
-    value: '20+',
+    value: '10+',
     label: 'Projects Delivered',
   },
   {
@@ -166,7 +220,7 @@ export const stats = [
     label: 'Years Learning',
   },
   {
-    value: '10+',
+    value: '60+',
     label: 'Technologies',
   },
   {
